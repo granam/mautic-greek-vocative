@@ -1,5 +1,5 @@
 BUNDLE = GranamGreekVocativeBundle
-CORE_VERSION = 1.0.1
+CORE_VERSION = 1.0.3
 CORE_DIR ?= var/core-$(CORE_VERSION)
 
 include $(CORE_DIR)/tools/plugin.mk
