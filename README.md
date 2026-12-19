@@ -22,6 +22,8 @@ for unwanted formatting
 = `κύριε Νίκο`
 - names in capitals or without accents work too, `[ΓΙΩΡΓΟΣ|vocative]` = `ΓΙΩΡΓΟ`, but a family name in -ος needs its
 accent to change, except one in -όπουλος
+- a note in brackets is left out, `[Γιώργος (VIP)|vocative]` = `Γιώργο`, and so is one in square brackets
+- formatting stays, `[<b>Γιώργος</b>|vocative]` = `<b>Γιώργο</b>`, but an alias replaces the name with its formatting
 - you can use it even in the subject of your email
 - it works also if Mautic sends emails in batches, as it does with Amazon SES, SparkPost or Mailjet
 - the gender comes from *κύριος*, *κυρία* or an adjective such as *Αγαπητός*, else from the name, known or by its
