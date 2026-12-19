@@ -1,7 +1,7 @@
 <?php
 return [
     'name' => 'Greek vocative',
-    'description' => 'Modifier to convert a name or given gender-dependent alias to its vocative form, useful for email opening salutation.',
+    'description' => 'Puts names in emails into the Greek vocative: [Γιώργος|vocative] → Γιώργο. It can also greet men and women differently.',
     'author' => 'Jaroslav Týc',
-    'version' => '5.0.2',
+    'version' => '5.0.3',
 ];
